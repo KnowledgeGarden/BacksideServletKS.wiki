@@ -13,9 +13,10 @@ The core ideas are these:
 * Each model can define its own services, such as custom databases, custom data analysis systems, and so forth.<br/>
 ## Servlet as application root
 BacksideServletKS, in its **main.java** class, will boot a collection of core applications. It will then boot any servlet defined in the file **/config/config-props.xml** as described next.<br/>
+
 ### config.xml
 &lt;list name="Servlets"&gt;<br/>
-<!--  		<parameter name="<some url fragment>" value="<servlet classpath" /> --><br/>
+   &lt;parameter name="_urlfragment_" value="_servlet.classpath_" /&gt;<br/>
 &lt;/list&gt;<br/><br/>
 Each servlet is addressed by a particular URL, such as http://server.com/_servlet_/... where _servlet_ might be, say "admin" for the admin servlet, or "tm" for the topic map servlet. That is the **name **in the parameter. The **value** in the parameter is the class path to the servlet class itself.</br> Consider this example:<br/><br/>
 org.topicquests.backside.servlet.apps.myapp.MyAppServlet<br/><br/>
