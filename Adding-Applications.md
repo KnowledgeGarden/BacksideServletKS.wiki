@@ -18,7 +18,7 @@ BacksideServletKS, in its **main.java** class, will boot a collection of core ap
 &lt;list name="Servlets"&gt;<br/>
    &lt;parameter name="_urlfragment_" value="_servlet.classpath_" /&gt;<br/>
 &lt;/list&gt;<br/><br/>
-Each servlet is addressed by a particular URL, such as http://server.com/_servlet_/... where _servlet_ might be, say "admin" for the admin servlet, or "tm" for the topic map servlet. That is the **name **in the parameter. The **value** in the parameter is the class path to the servlet class itself.</br> Consider this example:<br/><br/>
+Each servlet is addressed by a particular URL, such as http://server.com/_servlet_/... where _servlet_ might be, say "admin" for the admin servlet, or "tm" for the topic map servlet. That is the **name** in the parameter. The **value** in the parameter is the class path to the servlet class itself.</br> Consider this example:<br/><br/>
 org.topicquests.backside.servlet.apps.myapp.MyAppServlet<br/><br/>
 That would be the full classpath to a servlet class which gets booted by the system.<br/>
 ## Details
